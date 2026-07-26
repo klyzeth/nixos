@@ -194,6 +194,7 @@ xdg.portal = {
     neovim
     python3
     wirelesstools
+    sassc
     playerctl
     obsidian 
     vscode
