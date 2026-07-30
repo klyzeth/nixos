@@ -31,6 +31,8 @@
 
 
 
+
+
  
  
   # Polkit & Keyring for session management
@@ -115,7 +117,7 @@ xdg.portal = {
   
 
  
-  services.xserver.desktopManager.gnome.enable = true;
+  services.desktopManager.gnome.enable = true;
 
   # Printing
   services.printing.enable = true;
@@ -137,7 +139,7 @@ xdg.portal = {
   users.users."nose" = {
     isNormalUser = true;
     description = "nose";
-    extraGroups = [ "networkmanager" "wheel" ];
+    extraGroups = [ "networkmanager" "wheel" "adbusers" ];
     shell = pkgs.zsh;
     packages = with pkgs; [
       kdePackages.kate
@@ -183,7 +185,8 @@ xdg.portal = {
     gnome-extension-manager
     eww
     swayosd
-    pywal16 
+    pywal16
+    android-tools
     waypaper
     efibootmgr
     protonup-qt
@@ -191,6 +194,7 @@ xdg.portal = {
     localsend
     hydralauncher 
     evolution
+    motrix
     neovim
     python3
     wirelesstools
